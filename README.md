@@ -115,5 +115,5 @@ Aplikasi akan secara otomatis terbuka di peramban (browser) Anda pada alamat `ht
 
 ## ✍️ Kontributor & Lisensi
 
-- **Nama Anda** - *Inisiator & Pengembang Utama* - [@username-github-anda](https://github.com/username-github-anda)
+- **Nama Anda** - *Inisiator & Pengembang Utama* - [@ShahDelphi](https://github.com/ShahDelphi)
 - Lisensi: Proyek ini dilisensikan di bawah **MIT License**. Lihat file LICENSE untuk detail lebih lanjut.
